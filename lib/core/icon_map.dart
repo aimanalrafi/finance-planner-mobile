@@ -1,0 +1,65 @@
+import 'package:flutter/material.dart';
+
+/// Maps the Material Symbols names stored in the database (shared with the
+/// web app) onto Flutter's built-in Material icons.
+const Map<String, IconData> _iconMap = {
+  'home': Icons.home_outlined,
+  'local_fire_department': Icons.local_fire_department_outlined,
+  'bolt': Icons.bolt_outlined,
+  'wifi': Icons.wifi,
+  'radio': Icons.radio_outlined,
+  'smartphone': Icons.smartphone,
+  'health_and_safety': Icons.health_and_safety_outlined,
+  'shopping_cart': Icons.shopping_cart_outlined,
+  'school': Icons.school_outlined,
+  'train': Icons.train_outlined,
+  'verified_user': Icons.verified_user_outlined,
+  'gavel': Icons.gavel_outlined,
+  'medical_services': Icons.medical_services_outlined,
+  'pets': Icons.pets_outlined,
+  'sports_esports': Icons.sports_esports_outlined,
+  'person': Icons.person_outline,
+  'spa': Icons.spa_outlined,
+  'flight': Icons.flight_outlined,
+  'fitness_center': Icons.fitness_center_outlined,
+  'volunteer_activism': Icons.volunteer_activism_outlined,
+  'subscriptions': Icons.subscriptions_outlined,
+  'savings': Icons.savings_outlined,
+  'trending_up': Icons.trending_up,
+  'shield': Icons.shield_outlined,
+  'credit_card': Icons.credit_card_outlined,
+  'event_repeat': Icons.event_repeat_outlined,
+  'category': Icons.category_outlined,
+  'storefront': Icons.storefront_outlined,
+  'restaurant': Icons.restaurant_outlined,
+  'directions_car': Icons.directions_car_outlined,
+  'child_care': Icons.child_care_outlined,
+  'redeem': Icons.redeem_outlined,
+  'music_note': Icons.music_note_outlined,
+  'menu_book': Icons.menu_book_outlined,
+  'palette': Icons.palette_outlined,
+  'sailing': Icons.sailing_outlined,
+  'apartment': Icons.apartment_outlined,
+  'account_balance': Icons.account_balance_outlined,
+  'currency_bitcoin': Icons.currency_bitcoin,
+  'real_estate_agent': Icons.real_estate_agent_outlined,
+  'swap_horiz': Icons.swap_horiz,
+  'priority_high': Icons.priority_high,
+  'pending': Icons.pending_outlined,
+  'help': Icons.help_outline,
+  'analytics': Icons.analytics_outlined,
+  'calendar_month': Icons.calendar_month_outlined,
+  'settings': Icons.settings_outlined,
+};
+
+IconData iconFor(String name) => _iconMap[name] ?? Icons.category_outlined;
+
+/// Curated picker list for category creation (name → shown in picker).
+const List<String> pickableIcons = [
+  'home', 'bolt', 'wifi', 'smartphone', 'shopping_cart', 'train',
+  'restaurant', 'directions_car', 'medical_services', 'pets', 'school',
+  'health_and_safety', 'sports_esports', 'person', 'spa', 'flight',
+  'fitness_center', 'volunteer_activism', 'subscriptions', 'music_note',
+  'menu_book', 'palette', 'redeem', 'child_care', 'savings', 'trending_up',
+  'shield', 'account_balance', 'apartment', 'category',
+];

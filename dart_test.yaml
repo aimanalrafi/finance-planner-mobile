@@ -1,0 +1,6 @@
+tags:
+  contract:
+    skip: false
+
+# The contract suite needs a live server (CONTRACT_BASE_URL); the file
+# self-skips when the variable is absent, so plain `flutter test` stays green.
